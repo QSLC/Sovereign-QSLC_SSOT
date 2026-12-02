@@ -49,8 +49,10 @@ def get_all_pages(path, max_pages=100):
         pages += 1
         next_url = None
         for part in link_header.split(","):
-            match = re.match(r'\s*<([^>]+)>;\s*rel="([^"]+)"', part)
-            if match and match.group(2) == "next":
+            if 'rel="next"' not in part:
+                continue
+            match = re.search(r"<([^>]+)>", part)
+            if match:
                 next_url = urljoin(url, match.group(1))
                 break
         url = next_url
