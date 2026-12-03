@@ -1,6 +1,6 @@
 # QSLC Calendar + SSOT Sync — 2026-12-03
 
-Status: CALENDAR_WRITTEN / SSOT_COMMIT_PENDING / SOFTWARE_REPAIR_NOT_STARTED
+Status: CALENDAR_WRITTEN / SSOT_COMMITTED_VERIFIED / SOFTWARE_REPAIR_NOT_STARTED
 
 ## Calendar target
 Google Calendar: Work calendar (calendar ID 00769e49ae862326fb316daf742007a8ca7bd58062fc6236e6b38cd11853403c@group.calendar.google.com).
@@ -49,3 +49,9 @@ No application code, API keys, webhook secrets, routes, DNS, checkout, deploymen
 - Do not send email, share documents, accept loan terms, authorize debits or make payments.
 - Do not change DNS, secrets, routes, checkout, deployments, analytics, AWS resources or billing without explicit scoped approval.
 - Record unknown as UNKNOWN; never convert synthetic or owner-issued events into customer sales.
+
+## Commit evidence
+- Repository: QSLC/Sovereign-QSLC_SSOT
+- Path: evidence/2026-12-03-calendar-ssot-sync.md
+- Initial commit SHA: 6f269de25429df7a5c830122899b6a37743291e8
+- Read-back: file exists on main and calendar event read-back confirmed all five future reminders with the expected times, colors and notification settings.
