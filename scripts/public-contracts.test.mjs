@@ -4,6 +4,7 @@ import assert from 'node:assert/strict'
 const catalog = await readFile(new URL('../src/public/catalog.ts', import.meta.url), 'utf8')
 const app = await readFile(new URL('../src/App.tsx', import.meta.url), 'utf8')
 const calculator = await readFile(new URL('../src/public/components/LivingCalculatorDemo.tsx', import.meta.url), 'utf8')
+const pricing = await readFile(new URL('../src/public/components/PricingGrid.tsx', import.meta.url), 'utf8')
 
 const required = [
   ["Starter", 'price:49', "cadence:'monthly'"],
@@ -27,4 +28,8 @@ for (const [name, price, cadence] of required) {
 
 assert.match(calculator, /SYNTHETIC DEMO — NOT QSLC FINANCIAL DATA/)
 assert.match(app, /Private SSOT, payroll, banking, credentials, owner evidence/)
-console.log('Public product contract checks passed')
+assert.match(pricing, /QSLC Operations Data &amp; API/)
+assert.match(pricing, /up to 100 calls/)
+assert.match(pricing, /Provider API keys are not sold, transferred, or exposed/)
+assert.match(pricing, /Production API pricing is not published/)
+console.log('Public product and API-access contract checks passed')
