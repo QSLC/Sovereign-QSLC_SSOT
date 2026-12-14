@@ -1,0 +1,1 @@
+sale_date,product_id,product_name,customer_reference,currency,gross_amount,tax_amount,discount_amount,refund_amount,dispute_amount,processor_fee,payment_status,processor,checkout_session_id,payment_intent_id,charge_id,payout_id,payout_date,bank_deposit_id,bank_deposit_date,bank_account_last4,channel,campaign,source_reference
